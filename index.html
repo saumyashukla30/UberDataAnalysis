@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Display Example</title>
+    
+    <!-- CSS added here to control image width -->
+    <style>
+        img {
+            /* This is the key part for responsiveness */
+            max-width: 100%; 
+            height: auto;
+            /* Optional: styles for better presentation */
+            display: block;
+            margin: 10px auto; /* Centers the image and adds vertical spacing */
+            border: 1px solid #ccc; /* Optional: adds a light border */
+        }
+        body {
+            font-family: sans-serif;
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    
+   
+    
+
+    <!-- 
+      IMPORTANT: You must replace "page1.jpg" and "page2.jpg" with the actual filenames of 
+      images you have saved in the correct location for this to work.
+    -->
+    <img src="page1.jpeg" alt="Description of the first image content">
+
+    <hr>
+
+    <img src="page2.jpeg" alt="Description of the second image content">
+
+</body>
+</html>
